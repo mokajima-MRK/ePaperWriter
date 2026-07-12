@@ -4,11 +4,15 @@
 PC とスマートフォン向けの切り分けを強く意識したレスポンシブデザインとする。
 
 ## 対応する電子ペーパー
-Good Display DMN036EW
 
-* ePaper: E-Ink Spectra 6
-* 解像度: 400×600
-* カラー: 6色
+1. Good Display DMN036EW
+    * ePaper: E-Ink Spectra 6
+    * 解像度: 400×600
+    * カラー: 6色
+2. Santek EZ Sign (4.2 inch 4 Color Version)
+    * ePaper: 不明
+    * 解像度: 400×300
+    * カラー: 4色
 
 ### 通信プロトコル
 `docs/FMSC_NFC_Protocol.pdf` を参照
@@ -55,6 +59,14 @@ PC に接続されている Sony 製 NFC リーダーライター「RC-S300」�
 | yellow | #f0e050 |
 | green | #608050 |
 | blue | #5080b8 |
+
+#### Santek EZ Sign (4.2 inch 4 Color Version) の色
+|color|code|
+|:--|:--|
+| black | #000000 |
+| white | #ffffff |
+| red | #b71b22 |
+| yellow | #d2aa17 |
 
 ### デバイスへの書き込み
 画像の減色処理が完了後にボタン操作でデバイスへの書き込みを行う。
